@@ -1,0 +1,13 @@
+{
+  "name": "project-mesh",
+  "version": "4.0.0-preview.1",
+  "private": true,
+  "description": "PROJECT MESH 4.0 preview with configurable short-lived TURN credentials",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

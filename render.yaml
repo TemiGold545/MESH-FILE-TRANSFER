@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: project-mesh-4
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TURN_TTL_SECONDS
+        value: "3600"
+      - key: TURN_URLS
+        sync: false
+      - key: TURN_SHARED_SECRET
+        sync: false
